@@ -1,0 +1,33 @@
+# Node dependencies
+node_modules/
+Client/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Runtime/artifact files
+*.pid
+*.seed
+*.pid.lock
+
+# Client output downloads
+assets/downloads/*
+!assets/downloads/.gitkeep
+
+# Keep local environment files out of source control
+.env
+.env.*
